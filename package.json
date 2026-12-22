@@ -1,0 +1,35 @@
+{
+  "name": "gemini-tts-mcp",
+  "version": "1.0.0",
+  "description": "Local text-to-speech MCP server for the Gemini API. Generate a WAV with your own key.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.21.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs",
+    "check": "node check.mjs",
+    "speak": "node speak.mjs",
+    "configure": "node configure.mjs",
+    "list": "node list.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "license": "MIT",
+  "repository": "github:nrknithin/gemini-tts-mcp",
+  "main": "./speech.mjs",
+  "files": [
+    "server.mjs",
+    "speech.mjs",
+    "catalog.mjs",
+    "catalog.json",
+    "check.mjs",
+    "configure.mjs",
+    "speak.mjs",
+    "list.mjs"
+  ]
+}
